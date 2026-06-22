@@ -1,0 +1,29 @@
+{
+  "subject": "中文精读批注版",
+  "colors": {
+    "concept": [0.98, 0.78, 0.24],
+    "method": [0.31, 0.67, 0.95],
+    "risk": [0.94, 0.38, 0.32],
+    "result": [0.35, 0.76, 0.48],
+    "limitation": [0.72, 0.50, 0.88]
+  },
+  "annotations": [
+    {
+      "id": "S001",
+      "page": 1,
+      "kind": "highlight-note",
+      "anchors": ["exact short phrase", "fallback phrase"],
+      "category": "concept",
+      "comment": "中文批注，区分作者事实、推断和适用边界。"
+    },
+    {
+      "id": "F001",
+      "page": 2,
+      "kind": "figure-note",
+      "bbox": [42, 127, 553, 665],
+      "box_figure": false,
+      "category": "result",
+      "comment": "中文读图提示；默认只添加批注图标，不绘制图片外框。"
+    }
+  ]
+}

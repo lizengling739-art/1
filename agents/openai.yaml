@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术文献精读批注"
+  short_description: "精读学术PDF并生成中文原文批注版和可追溯的阅读文档"
+  default_prompt: "Use $annotating-academic-pdfs to closely read this paper and annotate the original PDF in Chinese."
